@@ -3,101 +3,53 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Mayk Tecnologías - Soluciones en tecnologías de la información, desarrollo web, soporte técnico y sistemas empresariales.">
+  <meta name="description" content="Mayk Tecnologías - Soluciones en tecnología, desarrollo web, sistemas empresariales, soporte técnico y transformación digital.">
   <title>Mayk Tecnologías | Soluciones en Tecnología</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="header">
-    <nav class="nav container">
-      <a class="logo" href="#inicio"><span>M</span> Mayk Tecnologías</a>
-      <button class="menu" id="menuBtn" aria-label="Abrir menú">☰</button>
-      <div class="links" id="navLinks">
-        <a href="#inicio">Inicio</a>
-        <a href="#servicios">Servicios</a>
-        <a href="#nosotros">Nosotros</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#contacto">Contacto</a>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <section id="inicio" class="hero">
-      <div class="container hero-grid">
-        <div>
-          <p class="eyebrow">TECNOLOGÍA • INNOVACIÓN • SOLUCIONES</p>
-          <h1>Soluciones tecnológicas para hacer crecer tu negocio.</h1>
-          <p class="lead">Desarrollamos páginas web, sistemas empresariales y soluciones digitales modernas, seguras y adaptadas a tus necesidades.</p>
-          <div class="actions">
-            <a class="btn primary" href="#contacto">Solicitar solución</a>
-            <a class="btn secondary" href="#servicios">Ver servicios</a>
-          </div>
-          <div class="stats">
-            <div><strong>Web</strong><span>Desarrollo moderno</span></div>
-            <div><strong>TI</strong><span>Soporte y asesoría</span></div>
-            <div><strong>360°</strong><span>Soluciones integrales</span></div>
-          </div>
-        </div>
-        <div class="hero-card">
-          <div class="orb"></div>
-          <div class="code-card">
-            <span>&lt;/&gt;</span>
-            <h3>Mayk Tecnologías</h3>
-            <p>Transformamos ideas en soluciones digitales.</p>
-            <div class="code-line"></div><div class="code-line short"></div><div class="code-line tiny"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="servicios" class="section">
-      <div class="container">
-        <div class="section-head"><p class="eyebrow">NUESTROS SERVICIOS</p><h2>Todo lo que necesitas en tecnología</h2><p>Soluciones prácticas para personas, emprendimientos y empresas.</p></div>
-        <div class="cards">
-          <article class="card"><div class="icon">⌘</div><h3>Desarrollo Web</h3><p>Páginas web profesionales, responsivas y optimizadas para diferentes dispositivos.</p><span>HTML • CSS • JavaScript</span></article>
-          <article class="card"><div class="icon">▣</div><h3>Sistemas Empresariales</h3><p>Sistemas de ventas, inventario, clientes, facturación y control administrativo.</p><span>PHP • MySQL • SQL</span></article>
-          <article class="card"><div class="icon">⚙</div><h3>Soporte Técnico</h3><p>Diagnóstico, mantenimiento, configuración y asistencia para equipos y sistemas.</p><span>Hardware • Software • Redes</span></article>
-          <article class="card"><div class="icon">◈</div><h3>Soluciones TI</h3><p>Asesoría tecnológica para digitalizar procesos y mejorar la productividad.</p><span>Consultoría • Automatización</span></article>
-        </div>
-      </div>
-    </section>
-
-    <section id="nosotros" class="section dark-section">
-      <div class="container two-col">
-        <div><p class="eyebrow">SOBRE MAYK TECNOLOGÍAS</p><h2>La tecnología debe ser útil, clara y accesible.</h2></div>
-        <div><p>Mayk Tecnologías nace con el propósito de brindar soluciones digitales que ayuden a negocios y profesionales a trabajar mejor. Combinamos diseño, programación, soporte y visión de negocio.</p><ul class="checks"><li>Diseños modernos y adaptables</li><li>Soluciones pensadas para cada necesidad</li><li>Enfoque en seguridad y facilidad de uso</li><li>Acompañamiento y soporte técnico</li></ul></div>
-      </div>
-    </section>
-
-    <section id="proyectos" class="section">
-      <div class="container">
-        <div class="section-head"><p class="eyebrow">PROYECTOS</p><h2>Ideas que se convierten en soluciones</h2></div>
-        <div class="projects">
-          <div class="project"><div class="project-number">01</div><h3>Sistema de Ventas</h3><p>Gestión de productos, clientes, stock y comprobantes.</p></div>
-          <div class="project"><div class="project-number">02</div><h3>Sitios Web Corporativos</h3><p>Presencia digital profesional para empresas y emprendimientos.</p></div>
-          <div class="project"><div class="project-number">03</div><h3>Automatización TI</h3><p>Procesos digitales para reducir tareas repetitivas y mejorar el control.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="contacto" class="contact section">
-      <div class="container contact-box">
-        <div><p class="eyebrow">CONTACTO</p><h2>¿Tienes una idea o necesitas una solución?</h2><p>Cuéntanos qué necesitas y podemos convertirlo en un proyecto tecnológico.</p></div>
-        <form id="contactForm">
-          <input id="nombre" type="text" placeholder="Nombre" required>
-          <input id="correo" type="email" placeholder="Correo electrónico" required>
-          <textarea id="mensaje" rows="4" placeholder="¿En qué podemos ayudarte?" required></textarea>
-          <button class="btn primary" type="submit">Enviar consulta</button>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer><div class="container footer-inner"><strong>Mayk Tecnologías</strong><span>© <span id="year"></span> • Soluciones en Tecnologías de la Información</span></div></footer>
-  <script src="script.js"></script>
+<header class="header">
+  <nav class="nav container">
+    <a class="logo" href="#inicio"><span>M</span> Mayk Tecnologías</a>
+    <button class="menu" id="menuBtn" aria-label="Abrir menú">☰</button>
+    <div class="links" id="navLinks">
+      <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a>
+      <a class="nav-quote" href="#cotizar">Cotizar ahora</a>
+    </div>
+  </nav>
+</header>
+<main>
+<section id="inicio" class="hero">
+  <div class="container hero-grid">
+    <div>
+      <p class="eyebrow">TECNOLOGÍA • INNOVACIÓN • RESULTADOS</p>
+      <h1>Impulsamos tu negocio con tecnología.</h1>
+      <p class="lead">Creamos páginas web, sistemas empresariales y soluciones digitales modernas para que trabajes mejor, vendas más y tengas el control de tu negocio.</p>
+      <div class="actions"><a class="btn primary" href="#cotizar">Cotizar ahora →</a><a class="btn secondary" href="#servicios">Explorar servicios</a></div>
+      <div class="stats"><div><strong>Web</strong><span>Diseño & desarrollo</span></div><div><strong>TI</strong><span>Soporte especializado</span></div><div><strong>360°</strong><span>Soluciones integrales</span></div></div>
+    </div>
+    <div class="hero-card"><div class="orb"></div><div class="code-card"><span>&lt;/&gt;</span><h3>Mayk Tecnologías</h3><p>Convertimos ideas en soluciones digitales.</p><div class="code-line"></div><div class="code-line short"></div><div class="code-line tiny"></div><div class="terminal">● ● ● &nbsp; SISTEMA ONLINE</div></div></div>
+  </div>
+</section>
+<section id="servicios" class="section">
+ <div class="container"><div class="section-head"><p class="eyebrow">NUESTROS SERVICIOS</p><h2>Soluciones para cada desafío tecnológico</h2><p>Desde una página web hasta sistemas completos para gestionar tu empresa.</p></div>
+  <div class="cards">
+   <article class="card"><div class="icon">⌘</div><h3>Desarrollo Web</h3><p>Web corporativa, landing pages y tiendas online rápidas, modernas y adaptables.</p><span>HTML • CSS • JavaScript</span></article>
+   <article class="card"><div class="icon">▣</div><h3>Sistemas Empresariales</h3><p>Ventas, inventario, clientes, reportes, boletas y herramientas de gestión.</p><span>PHP • MySQL • SQL</span></article>
+   <article class="card"><div class="icon">⚙</div><h3>Soporte Técnico</h3><p>Mantenimiento, configuración, diagnóstico y asistencia para equipos y redes.</p><span>Hardware • Software • Redes</span></article>
+   <article class="card"><div class="icon">◈</div><h3>Soluciones TI</h3><p>Digitalización y automatización de procesos para mejorar productividad y control.</p><span>Consultoría • Automatización</span></article>
+  </div>
+ </div>
+</section>
+<section id="nosotros" class="section dark-section"><div class="container two-col"><div><p class="eyebrow">SOBRE MAYK TECNOLOGÍAS</p><h2>Tu aliado para transformar ideas en tecnología.</h2><p class="dark-lead">Trabajamos con una visión práctica: tecnología útil, interfaces claras y soluciones que puedan crecer contigo.</p></div><div><ul class="checks"><li>Diseños modernos y responsive</li><li>Desarrollo orientado a resultados</li><li>Seguridad y facilidad de uso</li><li>Soporte y acompañamiento</li><li>Soluciones para emprendimientos y empresas</li></ul></div></div></section>
+<section id="proyectos" class="section"><div class="container"><div class="section-head"><p class="eyebrow">PROYECTOS</p><h2>Lo que podemos construir juntos</h2></div><div class="projects"><div class="project"><div class="project-number">01</div><h3>Sistema de Ventas</h3><p>Productos, clientes, stock, ventas, comprobantes y reportes.</p></div><div class="project"><div class="project-number">02</div><h3>Web Corporativa</h3><p>Una presencia digital profesional para presentar tus servicios.</p></div><div class="project"><div class="project-number">03</div><h3>Automatización TI</h3><p>Digitalizamos procesos repetitivos para ahorrar tiempo y mejorar el control.</p></div></div></div></section>
+<section id="cotizar" class="quote-section"><div class="container quote-box"><div><p class="eyebrow">COTIZACIÓN</p><h2>Cuéntanos qué necesitas.</h2><p>Solicita una cotización y te ayudaremos a definir la solución tecnológica adecuada para tu proyecto.</p></div><form id="quoteForm"><input id="qNombre" type="text" placeholder="Nombre o empresa" required><input id="qTelefono" type="tel" placeholder="Teléfono / WhatsApp" required><select id="qServicio" required><option value="">Selecciona un servicio</option><option>Desarrollo Web</option><option>Sistema Empresarial</option><option>Soporte Técnico</option><option>Solución TI</option><option>Otro proyecto</option></select><textarea id="qDetalle" rows="4" placeholder="Describe brevemente tu proyecto" required></textarea><button class="btn primary" type="submit">Solicitar cotización →</button></form></div></section>
+<section id="contacto" class="contact section"><div class="container contact-box"><div><p class="eyebrow">HABLEMOS</p><h2>¿Listo para dar el siguiente paso?</h2><p>Estamos preparados para ayudarte a convertir una necesidad en una solución digital.</p><div class="contact-points"><span>⚡ Respuesta rápida</span><span>💻 Soluciones personalizadas</span><span>🛠️ Soporte tecnológico</span></div></div><div class="contact-actions"><a class="btn primary" href="#cotizar">Cotizar ahora</a><a class="btn secondary" href="#servicios">Ver servicios</a></div></div></section>
+</main>
+<footer><div class="container footer-inner"><div><strong>Mayk Tecnologías</strong><p>Soluciones en Tecnologías de la Información</p></div><span>© <span id="year"></span> Mayk Tecnologías • Todos los derechos reservados</span></div></footer>
+<script src="script.js"></script>
 </body>
 </html>
